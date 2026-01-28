@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Navbar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold" href="#">
+        <img src="me.jpg" width="35"> E-Shop
+      </a>
+
+      <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+
+          <!-- Mega Menu -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Categories</a>
+            <div class="dropdown-menu mega-menu">
+              <div class="row">
+                <div class="col-md-4">
+                  <h6>Electronics</h6>
+                  <a class="dropdown-item" href="#">Mobiles</a>
+                  <a class="dropdown-item" href="#">Laptops</a>
+                </div>
+                <div class="col-md-4">
+                  <a href="index.html>" <h6>Fashion</h6></a>
+                  <a class="dropdown-item" href="#">Men</a>
+                  <a class="dropdown-item" href="#">Women</a>
+                </div>
+                <div class="col-md-4">
+                  <h6>Home</h6>
+                  <a class="dropdown-item" href="#">Decor</a>
+                  <a class="dropdown-item" href="#">Kitchen</a>
+
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Right Icons -->
+        <div class="d-flex gap-3 align-items-center">
+          <i class="bi bi-search text-white fs-5" onclick="toggleSearch()"></i>
+          <input type="text" id="searchBox" class="form-control search-input" placeholder="Search">
+
+          <div class="position-relative">
+            <i class="bi bi-cart3 text-white fs-5"></i>
+            <span class="badge bg-danger cart-badge">3</span>
+          </div>
+          <br>
+          <button class="open-btn" onclick="openNav()">☰ Profile</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PROFILE SIDE NAV -->
+  <div id="profileNav" class="side-nav">
+    <span class="close-btn" onclick="closeNav()">×</span>
+    <div class="profile-header">
+      <h3>Profile</h3>
+      <p>Hello User</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Sign Up</a></li>
+      <li><a href="#">My Orders</a></li>
+      <li class="danger"><a href="#">Delete Account</a></li>
+    </ul>
+  </div>
+
+
+
+
+
+
+  <section class="hero-slider">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+
+      <!-- DOT INDICATORS ONLY -->
+      <div class="carousel-indicators">
+        <button data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        <button data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+        <button data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+        <button data-bs-target="#heroCarousel" data-bs-slide-to="5"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active" style="background-image:url('a.jpg')">
+          <div class="overlay"></div>
+          <div class="carousel-caption text-white text-center">
+            <h1>Girl Makeup Collection</h1>
+            <p>Discover premium quality products crafted for your everyday lifestyle.</p>
+            <a href="#" class="btn btn-primary px-4">Read More</a>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item" style="background-image:url('b.avif')">
+          <div class="overlay"></div>
+          <div class="carousel-caption text-white text-center">
+            <h1>Exclusive Deals</h1>
+            <p>Save more with exciting discounts and special offers.</p>
+            <a href="#" class="btn btn-primary px-4">Read More</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item" style="background-image:url('c.jpg')">
+          <div class="overlay"></div>
+          <div class="carousel-caption text-white text-center">
+            <h1>Top Brands</h1>
+            <p>Shop from trusted brands with guaranteed quality.</p>
+            <a href="#" class="btn btn-primary px-4">Read More</a>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-item" style="background-image:url('d.jpg')">
+          <div class="overlay"></div>
+          <div class="carousel-caption text-white text-center">
+            <h1>Natural Glow Look</h1>
+            <p>Quick and reliable delivery to your doorstep.</p>
+            <a href="#" class="btn btn-primary px-4">Read More</a>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="carousel-item" style="background-image:url('e.webp')">
+          <div class="overlay"></div>
+          <div class="carousel-caption text-white text-center">
+            <h1>One Stop Shop</h1>
+            <p>Everything you need in one place.</p>
+            <a href="#" class="btn btn-primary px-4">Read More</a>
+          </div>
+        </div>
+
+
+
+
+
+
+        <!-- Slide 6 -->
+        <div class="carousel-item" style="background-image:url('sent.jpg')">
+          <div class="overlay"></div>
+          <div class="carousel-caption text-white text-center">
+            <h1></h1>
+            <p></p>
+
+          </div>
+        </div>
+
+
+
+
+
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="products">
+    <h2>NEW ARRIVALS</h2>
+
+    <div class="product-container">
+
+      <div class="card">
+        <span class="badge">NEW</span>
+        <img src="f.webp" alt="">
+        <h3>UV Protect Face Powder</h3>
+        <p>₹399</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <span class="badge">NEW</span>
+        <img src="h.webp" alt="">
+        <h3>Hydrating Lipstick</h3>
+        <p>₹499</p><br>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <span class="badge">NEW</span>
+        <img src="i.webp" alt="">
+        <h3>Moisture Cream</h3>
+        <p>₹349</p><br>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <span class="badge">NEW</span>
+        <img src="3.webp" alt="">
+        <h3>Lakmē Unreal Blur </h3>
+        <p>₹699</p><br>
+        <button>Add to Cart</button>
+      </div>
+
+
+
+
+      <div class="card">
+        <span class="badge">NEW</span>
+        <img src="j.webp" alt="">
+        <h3>Lakmē Forever Matte Sindoor</h3>
+        <p>₹131</p><br>
+        <button>Add to Cart</button>
+      </div>
+
+
+
+
+      <div class="card">
+        <span class="badge">NEW</span>
+        <img src="g.webp" alt="">
+        <h3>Lakmē Rouge Bloom</h3>
+        <p>₹1,799</p><br>
+        <button>Add to Cart</button>
+      </div>
+
+
+
+
+      <div class="card">
+        <span class="badge">NEW</span>
+        <img src="l.webp" alt="">
+        <h3>Lakmē 9 to5 Vitamin C</h3>
+        <p>₹500</p><br>
+        <button>Add to Cart</button>
+      </div>
+
+
+      <div class="card">
+        <span class="badge">NEW</span>
+        <img src="m..webp" alt="">
+        <h3>Lakmē Lumi Tints </h3>
+        <p>₹500</p><br><br>
+        <button>Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+
+  <div class="banner-slider">
+    <div class="banner-track">
+
+      <div class="banner">
+        <img src="n.jpg" alt="">
+      </div>
+
+      <div class="banner">
+        <img src="o.jpg" alt="">
+      </div>
+
+      <div class="banner">
+        <img src="p.jpg" alt="">
+      </div>
+
+      <div class="banner">
+        <img src="q.jpg" alt="">
+      </div>
+
+      <div class="banner">
+        <img src="sr.png" alt="">
+      </div>
+
+    </div>
+
+    <button class="nav prev">&#10094;</button>
+    <button class="nav next">&#10095;</button>
+  </div>
+
+  <div class="slider-wrapper" id="vk">
+    <h2>Apple Smartphones</h2>
+    <button class="nav prev">❮</button>
+
+    <div class="slider" id="slider">
+      <div class="card">
+        <img src="4.webp">
+        <h3>Apple iPhone 16 (Sage, 256 GB)</h3>
+        <p>₹82,900</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="5.webp">
+        <h3>Apple iPhone 17 Pro</h3>
+        <p>₹1,74,900</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="6.webp">
+        <h3>Apple iPhone 15 Pro</h3>
+        <p>₹1,84,900</p>
+        <button>Add to Cart</button>
+      </div>
+
+
+      <div class="card">
+        <img src="8.webp">
+        <h3>Apple iPhone 14 (Midnight, 128 GB)</h3>
+        <p>₹47,999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <!-- duplicate for smooth loop -->
+      <div class="card">
+        <img src="9.webp">
+        <h3>Apple iPhone 11 (Black, 64 GB)</h3>
+        <p>43,900</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+    <button class="nav next">❯</button>
+    <button class="nav next">
+      << /button>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
